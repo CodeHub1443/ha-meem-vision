@@ -54,13 +54,13 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
-  --shadow-glass: 0 1px 0 0 rgb(255 255 255 / 0.7) inset,
-    0 28px 60px -30px rgb(15 23 42 / 0.14),
-    0 2px 8px -3px rgb(15 23 42 / 0.05);
-  --shadow-float: 0 30px 70px -30px rgb(15 23 42 / 0.18),
-    0 10px 24px -10px rgb(15 23 42 / 0.08);
-  --shadow-soft: 0 1px 2px 0 rgb(15 23 42 / 0.03),
-    0 10px 30px -18px rgb(15 23 42 / 0.08);
+  --shadow-glass: 0 1px 0 0 rgb(255 255 255 / 0.04) inset,
+    0 28px 60px -30px rgb(0 0 0 / 0.55),
+    0 2px 8px -3px rgb(0 0 0 / 0.35);
+  --shadow-float: 0 30px 70px -30px rgb(0 0 0 / 0.6),
+    0 10px 24px -10px rgb(0 0 0 / 0.4);
+  --shadow-soft: 0 1px 2px 0 rgb(0 0 0 / 0.3),
+    0 10px 30px -18px rgb(0 0 0 / 0.35);
 }
 
 :root {
