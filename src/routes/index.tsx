@@ -13,19 +13,21 @@ import {
   HelpCircle,
   ChevronRight,
 } from "lucide-react";
-import { EnterpriseMap } from "@/components/hameem/EnterpriseMap";
-import { HealthRadial } from "@/components/hameem/HealthRadial";
+import { EnterpriseTwin } from "@/components/hameem/EnterpriseTwin";
+import { ExecutiveBriefing } from "@/components/hameem/ExecutiveBriefing";
+import { HealthRibbons } from "@/components/hameem/HealthRibbons";
+import { ActivityStream } from "@/components/hameem/ActivityStream";
 import { Shell, SectionHeader } from "@/components/hameem/Shell";
 
 export const Route = createFileRoute("/")({
   component: Dashboard,
   head: () => ({
     meta: [
-      { title: "Ha-Meem OS — Executive Dashboard" },
+      { title: "Ha-Meem OS — Enterprise Command Center" },
       {
         name: "description",
         content:
-          "Executive operating system for Ha-Meem Group. 26 factories, one calm morning briefing.",
+          "The living Enterprise Twin for Ha-Meem Group. One calm morning briefing across 15 units.",
       },
     ],
   }),
@@ -35,22 +37,23 @@ function Dashboard() {
   return (
     <Shell>
       <Hero />
-      <Priorities />
+      <ExecutiveBriefing />
 
       <div className="grid grid-cols-12 gap-6 mt-8">
         <div className="col-span-12 xl:col-span-8">
-          <EnterpriseMap />
+          <EnterpriseTwin />
         </div>
         <div className="col-span-12 xl:col-span-4">
-          <HealthRadial />
+          <HealthRibbons />
         </div>
       </div>
 
+      <Priorities />
       <AIInsights />
 
       <div className="grid grid-cols-12 gap-6 mt-8">
         <div className="col-span-12 lg:col-span-5">
-          <Timeline />
+          <ActivityStream />
         </div>
         <div className="col-span-12 lg:col-span-7">
           <Decisions />
