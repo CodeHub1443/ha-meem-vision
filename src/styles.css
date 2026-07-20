@@ -54,24 +54,80 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
-  --shadow-glass: 0 1px 0 0 rgb(255 255 255 / 0.04) inset,
-    0 28px 60px -30px rgb(0 0 0 / 0.55),
-    0 2px 8px -3px rgb(0 0 0 / 0.35);
-  --shadow-float: 0 30px 70px -30px rgb(0 0 0 / 0.6),
-    0 10px 24px -10px rgb(0 0 0 / 0.4);
-  --shadow-soft: 0 1px 2px 0 rgb(0 0 0 / 0.3),
-    0 10px 30px -18px rgb(0 0 0 / 0.35);
+  --shadow-glass: 0 1px 0 0 rgb(255 255 255 / 0.7) inset,
+    0 28px 60px -30px rgb(15 23 42 / 0.14),
+    0 2px 8px -3px rgb(15 23 42 / 0.05);
+  --shadow-float: 0 30px 70px -30px rgb(15 23 42 / 0.18),
+    0 10px 24px -10px rgb(15 23 42 / 0.08);
+  --shadow-soft: 0 1px 2px 0 rgb(15 23 42 / 0.03),
+    0 10px 30px -18px rgb(15 23 42 / 0.08);
 }
 
 :root {
   --radius: 0.9rem;
 
-  /* Deep navy — inspired by attached dark UI */
+  /* Cool architectural paper (LIGHT) */
+  --background: oklch(0.975 0.005 240);
+  --surface: oklch(0.97 0.006 235);
+  --surface-2: oklch(0.945 0.008 235);
+
+  --ink: oklch(0.24 0.02 250);
+  --ink-soft: oklch(0.42 0.018 245);
+  --ink-mute: oklch(0.6 0.012 240);
+
+  --foreground: var(--ink);
+  --hairline: oklch(0.9 0.008 235);
+
+  --card: oklch(1 0 0);
+  --card-foreground: var(--ink);
+  --popover: oklch(0.995 0.003 235);
+  --popover-foreground: var(--ink);
+
+  --primary: oklch(0.55 0.14 200);
+  --primary-foreground: oklch(0.98 0.005 240);
+
+  --secondary: oklch(0.955 0.008 235);
+  --secondary-foreground: var(--ink);
+
+  --muted: oklch(0.95 0.008 235);
+  --muted-foreground: oklch(0.5 0.014 245);
+
+  --accent: oklch(0.6 0.14 220);
+  --accent-foreground: oklch(0.98 0.005 240);
+
+  --copper: oklch(0.55 0.095 45);
+  --copper-soft: oklch(0.8 0.05 50);
+  --copper-glow: oklch(0.68 0.11 48);
+
+  --success: oklch(0.62 0.09 165);
+  --warning: oklch(0.72 0.12 75);
+  --critical: oklch(0.58 0.18 25);
+  --destructive: oklch(0.58 0.18 25);
+  --destructive-foreground: oklch(0.98 0.005 240);
+
+  --border: oklch(0.9 0.008 235);
+  --input: oklch(0.92 0.008 235);
+  --ring: oklch(0.55 0.14 200);
+
+  --hero-tint-a: color-mix(in oklab, var(--color-copper) 5%, transparent);
+  --hero-tint-b: color-mix(in oklab, oklch(0.7 0.06 240) 12%, transparent);
+  --hero-tint-c: transparent;
+
+  --shadow-glass: 0 1px 0 0 rgb(255 255 255 / 0.7) inset,
+    0 28px 60px -30px rgb(15 23 42 / 0.14),
+    0 2px 8px -3px rgb(15 23 42 / 0.05);
+  --shadow-float: 0 30px 70px -30px rgb(15 23 42 / 0.18),
+    0 10px 24px -10px rgb(15 23 42 / 0.08);
+  --shadow-soft: 0 1px 2px 0 rgb(15 23 42 / 0.03),
+    0 10px 30px -18px rgb(15 23 42 / 0.08);
+}
+
+.dark {
+  /* Deep navy — DARK */
   --background: oklch(0.19 0.028 260);
   --surface: oklch(0.22 0.03 260);
   --surface-2: oklch(0.26 0.032 260);
 
-  /* Cool bright ink on dark */
   --ink: oklch(0.97 0.005 240);
   --ink-soft: oklch(0.82 0.012 240);
   --ink-mute: oklch(0.6 0.015 245);
@@ -96,7 +152,6 @@
   --accent: oklch(0.72 0.16 220);
   --accent-foreground: oklch(0.18 0.03 260);
 
-  /* Warm brushed copper preserved as tertiary */
   --copper: oklch(0.72 0.13 55);
   --copper-soft: oklch(0.6 0.09 50);
   --copper-glow: oklch(0.8 0.14 55);
@@ -104,38 +159,22 @@
   --success: oklch(0.78 0.16 165);
   --warning: oklch(0.82 0.15 85);
   --critical: oklch(0.68 0.2 25);
-  --destructive: oklch(0.68 0.2 25);
-  --destructive-foreground: oklch(0.98 0.005 240);
 
   --border: oklch(1 0 0 / 8%);
   --input: oklch(1 0 0 / 10%);
   --ring: oklch(0.78 0.15 175);
-}
 
-.dark {
-  --background: oklch(0.17 0.012 250);
-  --surface: oklch(0.2 0.014 250);
-  --surface-2: oklch(0.24 0.016 250);
-  --ink: oklch(0.96 0.005 240);
-  --ink-soft: oklch(0.82 0.008 240);
-  --ink-mute: oklch(0.62 0.01 240);
-  --foreground: var(--ink);
-  --hairline: oklch(0.32 0.014 250);
-  --card: oklch(0.21 0.014 250);
-  --card-foreground: var(--ink);
-  --popover: oklch(0.21 0.014 250);
-  --popover-foreground: var(--ink);
-  --primary: oklch(0.96 0.005 240);
-  --primary-foreground: oklch(0.21 0.014 250);
-  --secondary: oklch(0.26 0.016 250);
-  --secondary-foreground: var(--ink);
-  --muted: oklch(0.25 0.016 250);
-  --muted-foreground: oklch(0.7 0.01 240);
-  --accent: oklch(0.29 0.02 250);
-  --accent-foreground: var(--ink);
-  --border: oklch(1 0 0 / 8%);
-  --input: oklch(1 0 0 / 12%);
-  --ring: oklch(0.68 0.11 48);
+  --hero-tint-a: color-mix(in oklab, oklch(0.6 0.16 200) 14%, transparent);
+  --hero-tint-b: color-mix(in oklab, oklch(0.6 0.18 165) 12%, transparent);
+  --hero-tint-c: color-mix(in oklab, var(--color-copper) 8%, transparent);
+
+  --shadow-glass: 0 1px 0 0 rgb(255 255 255 / 0.04) inset,
+    0 28px 60px -30px rgb(0 0 0 / 0.55),
+    0 2px 8px -3px rgb(0 0 0 / 0.35);
+  --shadow-float: 0 30px 70px -30px rgb(0 0 0 / 0.6),
+    0 10px 24px -10px rgb(0 0 0 / 0.4);
+  --shadow-soft: 0 1px 2px 0 rgb(0 0 0 / 0.3),
+    0 10px 30px -18px rgb(0 0 0 / 0.35);
 }
 
 @layer base {
@@ -149,12 +188,13 @@
     font-feature-settings: "ss01", "cv11", "cv02";
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
+    transition: background-color 400ms ease, color 400ms ease;
   }
   body {
     background-image:
-      radial-gradient(ellipse 1200px 700px at 12% -10%, color-mix(in oklab, oklch(0.6 0.16 200) 14%, transparent), transparent 60%),
-      radial-gradient(ellipse 900px 500px at 100% 100%, color-mix(in oklab, oklch(0.6 0.18 165) 12%, transparent), transparent 60%),
-      radial-gradient(ellipse 700px 400px at 100% 0%, color-mix(in oklab, var(--color-copper) 8%, transparent), transparent 60%);
+      radial-gradient(ellipse 1200px 700px at 12% -10%, var(--hero-tint-a), transparent 60%),
+      radial-gradient(ellipse 900px 500px at 100% 100%, var(--hero-tint-b), transparent 60%),
+      radial-gradient(ellipse 700px 400px at 100% 0%, var(--hero-tint-c), transparent 60%);
     background-attachment: fixed;
   }
   h1, h2, h3, .font-display {

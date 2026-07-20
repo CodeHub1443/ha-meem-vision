@@ -1,4 +1,5 @@
 import { Search, Bell, Sparkles, Cloud } from "lucide-react";
+import { ThemeToggle } from "@/components/hameem/ThemeToggle";
 import { useEffect, useState } from "react";
 
 export function TopNav({ onOpenCopilot }: { onOpenCopilot: () => void }) {
@@ -47,6 +48,8 @@ export function TopNav({ onOpenCopilot }: { onOpenCopilot: () => void }) {
           <Sparkles className="w-3.5 h-3.5 text-copper-glow" strokeWidth={1.8}/>
           Ask Copilot
         </button>
+
+        <ThemeToggle />
 
         <button className="relative w-9 h-9 rounded-lg border hairline bg-card hover:bg-surface-2 transition-colors flex items-center justify-center">
           <Bell className="w-4 h-4 text-ink-soft" strokeWidth={1.6}/>
