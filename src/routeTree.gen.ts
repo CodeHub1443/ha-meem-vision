@@ -9,8 +9,62 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as SecurityRouteImport } from './routes/security'
+import { Route as ReportsRouteImport } from './routes/reports'
+import { Route as ProductionRouteImport } from './routes/production'
+import { Route as OrdersRouteImport } from './routes/orders'
+import { Route as FactoriesRouteImport } from './routes/factories'
+import { Route as ComplianceRouteImport } from './routes/compliance'
+import { Route as BuyersRouteImport } from './routes/buyers'
+import { Route as AiIntelligenceRouteImport } from './routes/ai-intelligence'
 import { Route as IndexRouteImport } from './routes/index'
 
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SecurityRoute = SecurityRouteImport.update({
+  id: '/security',
+  path: '/security',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReportsRoute = ReportsRouteImport.update({
+  id: '/reports',
+  path: '/reports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductionRoute = ProductionRouteImport.update({
+  id: '/production',
+  path: '/production',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OrdersRoute = OrdersRouteImport.update({
+  id: '/orders',
+  path: '/orders',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FactoriesRoute = FactoriesRouteImport.update({
+  id: '/factories',
+  path: '/factories',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ComplianceRoute = ComplianceRouteImport.update({
+  id: '/compliance',
+  path: '/compliance',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BuyersRoute = BuyersRouteImport.update({
+  id: '/buyers',
+  path: '/buyers',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AiIntelligenceRoute = AiIntelligenceRouteImport.update({
+  id: '/ai-intelligence',
+  path: '/ai-intelligence',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
@@ -19,28 +73,158 @@ const IndexRoute = IndexRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/ai-intelligence': typeof AiIntelligenceRoute
+  '/buyers': typeof BuyersRoute
+  '/compliance': typeof ComplianceRoute
+  '/factories': typeof FactoriesRoute
+  '/orders': typeof OrdersRoute
+  '/production': typeof ProductionRoute
+  '/reports': typeof ReportsRoute
+  '/security': typeof SecurityRoute
+  '/settings': typeof SettingsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/ai-intelligence': typeof AiIntelligenceRoute
+  '/buyers': typeof BuyersRoute
+  '/compliance': typeof ComplianceRoute
+  '/factories': typeof FactoriesRoute
+  '/orders': typeof OrdersRoute
+  '/production': typeof ProductionRoute
+  '/reports': typeof ReportsRoute
+  '/security': typeof SecurityRoute
+  '/settings': typeof SettingsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/ai-intelligence': typeof AiIntelligenceRoute
+  '/buyers': typeof BuyersRoute
+  '/compliance': typeof ComplianceRoute
+  '/factories': typeof FactoriesRoute
+  '/orders': typeof OrdersRoute
+  '/production': typeof ProductionRoute
+  '/reports': typeof ReportsRoute
+  '/security': typeof SecurityRoute
+  '/settings': typeof SettingsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/ai-intelligence'
+    | '/buyers'
+    | '/compliance'
+    | '/factories'
+    | '/orders'
+    | '/production'
+    | '/reports'
+    | '/security'
+    | '/settings'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/ai-intelligence'
+    | '/buyers'
+    | '/compliance'
+    | '/factories'
+    | '/orders'
+    | '/production'
+    | '/reports'
+    | '/security'
+    | '/settings'
+  id:
+    | '__root__'
+    | '/'
+    | '/ai-intelligence'
+    | '/buyers'
+    | '/compliance'
+    | '/factories'
+    | '/orders'
+    | '/production'
+    | '/reports'
+    | '/security'
+    | '/settings'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AiIntelligenceRoute: typeof AiIntelligenceRoute
+  BuyersRoute: typeof BuyersRoute
+  ComplianceRoute: typeof ComplianceRoute
+  FactoriesRoute: typeof FactoriesRoute
+  OrdersRoute: typeof OrdersRoute
+  ProductionRoute: typeof ProductionRoute
+  ReportsRoute: typeof ReportsRoute
+  SecurityRoute: typeof SecurityRoute
+  SettingsRoute: typeof SettingsRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/security': {
+      id: '/security'
+      path: '/security'
+      fullPath: '/security'
+      preLoaderRoute: typeof SecurityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reports': {
+      id: '/reports'
+      path: '/reports'
+      fullPath: '/reports'
+      preLoaderRoute: typeof ReportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/production': {
+      id: '/production'
+      path: '/production'
+      fullPath: '/production'
+      preLoaderRoute: typeof ProductionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/orders': {
+      id: '/orders'
+      path: '/orders'
+      fullPath: '/orders'
+      preLoaderRoute: typeof OrdersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/factories': {
+      id: '/factories'
+      path: '/factories'
+      fullPath: '/factories'
+      preLoaderRoute: typeof FactoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/compliance': {
+      id: '/compliance'
+      path: '/compliance'
+      fullPath: '/compliance'
+      preLoaderRoute: typeof ComplianceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/buyers': {
+      id: '/buyers'
+      path: '/buyers'
+      fullPath: '/buyers'
+      preLoaderRoute: typeof BuyersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ai-intelligence': {
+      id: '/ai-intelligence'
+      path: '/ai-intelligence'
+      fullPath: '/ai-intelligence'
+      preLoaderRoute: typeof AiIntelligenceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -53,6 +237,15 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AiIntelligenceRoute: AiIntelligenceRoute,
+  BuyersRoute: BuyersRoute,
+  ComplianceRoute: ComplianceRoute,
+  FactoriesRoute: FactoriesRoute,
+  OrdersRoute: OrdersRoute,
+  ProductionRoute: ProductionRoute,
+  ReportsRoute: ReportsRoute,
+  SecurityRoute: SecurityRoute,
+  SettingsRoute: SettingsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
