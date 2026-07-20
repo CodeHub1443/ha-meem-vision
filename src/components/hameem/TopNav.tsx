@@ -49,6 +49,8 @@ export function TopNav({ onOpenCopilot }: { onOpenCopilot: () => void }) {
           Ask Copilot
         </button>
 
+        <ThemeToggle />
+
         <button className="relative w-9 h-9 rounded-lg border hairline bg-card hover:bg-surface-2 transition-colors flex items-center justify-center">
           <Bell className="w-4 h-4 text-ink-soft" strokeWidth={1.6}/>
           <span className="absolute top-2 right-2 w-1.5 h-1.5 rounded-full bg-copper animate-pulse-node" />
