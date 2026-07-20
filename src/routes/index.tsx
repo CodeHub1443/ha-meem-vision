@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import {
   ArrowUpRight,
+  ArrowRight,
   Sparkles,
   AlertTriangle,
   TrendingUp,
@@ -10,6 +11,7 @@ import {
   Check,
   X,
   HelpCircle,
+  ChevronRight,
 } from "lucide-react";
 import { EnterpriseTwin } from "@/components/hameem/EnterpriseTwin";
 import { ExecutiveBriefing } from "@/components/hameem/ExecutiveBriefing";
