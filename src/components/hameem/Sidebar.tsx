@@ -46,10 +46,14 @@ export function Sidebar() {
             key={it.label}
             to={it.to}
             activeOptions={{ exact: it.to === "/" }}
-            className="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-[13px] transition-all text-ink-soft hover:bg-card/80 hover:text-ink data-[status=active]:bg-card data-[status=active]:shadow-soft data-[status=active]:text-ink data-[status=active]:border data-[status=active]:border-hairline"
+            className="group relative flex items-center gap-3 pl-4 pr-3 py-2.5 rounded-lg text-[13px] transition-all duration-300 text-ink-soft hover:text-ink data-[status=active]:text-ink"
           >
+            <span
+              className="absolute left-0 top-1/2 -translate-y-1/2 w-[2px] h-0 rounded-r-full bg-copper opacity-0 transition-all duration-300 group-data-[status=active]:h-5 group-data-[status=active]:opacity-100"
+              aria-hidden
+            />
             <it.icon
-              className={`w-[15px] h-[15px] group-data-[status=active]:text-copper ${it.accent ? "text-copper" : ""}`}
+              className={`w-[15px] h-[15px] transition-colors duration-300 group-data-[status=active]:text-copper ${it.accent ? "text-copper" : ""}`}
               strokeWidth={1.6}
             />
             <span className="flex-1 text-left font-medium">{it.label}</span>
