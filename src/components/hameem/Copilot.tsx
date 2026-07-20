@@ -41,21 +41,6 @@ export function Copilot({ open, onClose }: { open: boolean; onClose: () => void 
 
   return (
     <>
-      {/* FAB */}
-      {!open && (
-        <button
-          onClick={() => (onClose as any)()}
-          className="fixed bottom-8 right-8 z-40 group"
-          aria-label="Open AI Copilot"
-        >
-          <span className="absolute inset-0 rounded-full bg-copper/30 blur-xl group-hover:bg-copper/50 transition-all" />
-          <span className="relative flex items-center gap-2.5 pl-4 pr-5 py-3.5 rounded-full bg-ink text-primary-foreground shadow-float text-[13px] font-medium">
-            <Sparkles className="w-4 h-4 text-copper-glow" strokeWidth={1.8} />
-            AI Copilot
-          </span>
-        </button>
-      )}
-
       {/* Panel */}
       <div
         className={`fixed inset-0 z-50 transition-all duration-500 ${open ? "pointer-events-auto" : "pointer-events-none"}`}
