@@ -73,6 +73,20 @@ function Dashboard() {
       </main>
 
       <Copilot open={copilotOpen} onClose={() => setCopilotOpen(false)} />
+
+      {!copilotOpen && (
+        <button
+          onClick={() => setCopilotOpen(true)}
+          className="fixed bottom-8 right-8 z-40 group"
+          aria-label="Open AI Copilot"
+        >
+          <span className="absolute inset-0 rounded-full bg-copper/30 blur-xl group-hover:bg-copper/50 transition-all" />
+          <span className="relative flex items-center gap-2.5 pl-4 pr-5 py-3.5 rounded-full bg-ink text-primary-foreground shadow-float text-[13px] font-medium">
+            <Sparkles className="w-4 h-4 text-copper-glow" strokeWidth={1.8} />
+            AI Copilot
+          </span>
+        </button>
+      )}
     </div>
   );
 }
