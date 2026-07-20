@@ -1,4 +1,5 @@
 import { Search, Bell, Sparkles, Cloud } from "lucide-react";
+import { ThemeToggle } from "@/components/hameem/ThemeToggle";
 import { useEffect, useState } from "react";
 
 export function TopNav({ onOpenCopilot }: { onOpenCopilot: () => void }) {
