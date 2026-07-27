@@ -79,7 +79,7 @@ function Hero() {
         Monday · 20 July 2026 · Executive Briefing
       </div>
       <h1 className="font-display text-[64px] leading-[1.02] tracking-[-0.03em] text-ink font-normal">
-        Good morning, <span className="italic text-copper">Mr. Sajib.</span>
+        Good morning, <span className="italic text-copper">Mr. Sajid.</span>
       </h1>
       <p className="mt-6 max-w-3xl text-[17px] leading-[1.7] text-ink-soft">
         Overnight your enterprise moved through 214 events. Here is what deserves five

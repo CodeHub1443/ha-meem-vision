@@ -58,7 +58,7 @@ export function TopNav({ onOpenCopilot }: { onOpenCopilot: () => void }) {
 
         <div className="flex items-center gap-2.5 pl-2">
           <div className="flex flex-col items-end leading-tight">
-            <span className="text-[12px] font-medium text-ink">Mr. Sajib</span>
+            <span className="text-[12px] font-medium text-ink">Mr. Sajid</span>
             <span className="text-[10px] text-ink-mute">Chairman & CEO</span>
           </div>
           <div className="w-9 h-9 rounded-full bg-gradient-to-br from-copper to-copper-soft flex items-center justify-center text-primary-foreground font-display font-medium text-sm shadow-soft">

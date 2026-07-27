@@ -77,14 +77,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Ha-Meem OS — Good Morning, Mr. Sajib" },
+      { title: "Ha-Meem OS — Good Morning, Mr. Sajid" },
       {
         name: "description",
         content:
           "Executive operating system for Ha-Meem Group. 26 factories, one calm morning briefing.",
       },
       { name: "author", content: "Ha-Meem Group" },
-      { property: "og:title", content: "Ha-Meem OS — Good Morning, Mr. Sajib" },
+      { property: "og:title", content: "Ha-Meem OS — Good Morning, Mr. Sajid" },
       {
         property: "og:description",
         content:
@@ -92,7 +92,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Ha-Meem OS — Good Morning, Mr. Sajib" },
+      { name: "twitter:title", content: "Ha-Meem OS — Good Morning, Mr. Sajid" },
       { name: "twitter:description", content: "Executive operating system for Ha-Meem Group. 26 factories, one calm morning briefing." },
       { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/acbe3239-6e90-4369-9550-f8ac02113b30/id-preview-15e57353--4416fa92-073a-43ae-be52-78d89f89eede.lovable.app-1784525632472.png" },
       { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/acbe3239-6e90-4369-9550-f8ac02113b30/id-preview-15e57353--4416fa92-073a-43ae-be52-78d89f89eede.lovable.app-1784525632472.png" },
