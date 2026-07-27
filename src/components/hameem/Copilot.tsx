@@ -77,7 +77,7 @@ export function Copilot({ open, onClose }: { open: boolean; onClose: () => void 
               <>
                 <div>
                   <div className="text-[11px] uppercase tracking-wider text-ink-mute mb-3 font-medium">
-                    Good morning, Mr. Sajib
+                    Good morning, Mr. Sajid
                   </div>
                   <p className="font-display text-2xl text-ink leading-snug">
                     Ask anything about your 26 factories, buyers, or operations.
