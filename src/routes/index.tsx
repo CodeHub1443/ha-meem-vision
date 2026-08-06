@@ -17,7 +17,9 @@ import { EnterpriseTwin } from "@/components/hameem/EnterpriseTwin";
 import { ExecutiveBriefing } from "@/components/hameem/ExecutiveBriefing";
 import { HealthRibbons } from "@/components/hameem/HealthRibbons";
 import { ActivityStream } from "@/components/hameem/ActivityStream";
+import { ShippingPulse } from "@/components/hameem/ShippingPulse";
 import { Shell, SectionHeader } from "@/components/hameem/Shell";
+
 
 export const Route = createFileRoute("/")({
   component: Dashboard,
@@ -49,7 +51,9 @@ function Dashboard() {
       </div>
 
       <Priorities />
+      <ShippingPulse />
       <AIInsights />
+
 
       <div className="grid grid-cols-12 gap-6 mt-8">
         <div className="col-span-12 lg:col-span-5">

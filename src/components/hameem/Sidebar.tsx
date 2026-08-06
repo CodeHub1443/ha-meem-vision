@@ -2,6 +2,7 @@ import {
   LayoutDashboard,
   Factory,
   ShoppingBag,
+  Ship,
   Cog,
   Users,
   Sparkles,
@@ -16,6 +17,7 @@ const items = [
   { icon: LayoutDashboard, label: "Dashboard", to: "/" as const },
   { icon: Factory, label: "Factories", to: "/factories" as const, badge: "26" },
   { icon: ShoppingBag, label: "Orders", to: "/orders" as const },
+  { icon: Ship, label: "Shipping", to: "/shipping" as const, badge: "34" },
   { icon: Cog, label: "Production", to: "/production" as const },
   { icon: Users, label: "Buyers", to: "/buyers" as const },
   { icon: Sparkles, label: "AI Intelligence", to: "/ai-intelligence" as const, accent: true },
@@ -24,6 +26,7 @@ const items = [
   { icon: BarChart3, label: "Reports", to: "/reports" as const },
   { icon: Settings, label: "Settings", to: "/settings" as const },
 ];
+
 
 export function Sidebar() {
   return (
