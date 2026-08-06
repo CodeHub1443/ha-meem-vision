@@ -17,7 +17,9 @@ import { EnterpriseTwin } from "@/components/hameem/EnterpriseTwin";
 import { ExecutiveBriefing } from "@/components/hameem/ExecutiveBriefing";
 import { HealthRibbons } from "@/components/hameem/HealthRibbons";
 import { ActivityStream } from "@/components/hameem/ActivityStream";
+import { ShippingPulse } from "@/components/hameem/ShippingPulse";
 import { Shell, SectionHeader } from "@/components/hameem/Shell";
+
 
 export const Route = createFileRoute("/")({
   component: Dashboard,
