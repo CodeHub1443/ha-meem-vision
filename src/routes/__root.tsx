@@ -10,7 +10,6 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
-import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
   return (
@@ -38,7 +37,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
-    reportLovableError(error, { boundary: "tanstack_root_error_component" });
+    console.error(error);
   }, [error]);
 
   return (
@@ -77,14 +76,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Ha-Meem OS — Good Morning, Mr. Sajid" },
+      { name: "theme-color", content: "#0B0F14" },
+      { title: "Ha-Meem OS — Enterprise Command Center" },
       {
         name: "description",
         content:
           "Executive operating system for Ha-Meem Group. 26 factories, one calm morning briefing.",
       },
-      { name: "author", content: "Ha-Meem Group" },
-      { property: "og:title", content: "Ha-Meem OS — Good Morning, Mr. Sajid" },
+      { name: "author", content: "Tanvir Tabassum · TDI" },
+      { property: "og:title", content: "Ha-Meem OS — Enterprise Command Center" },
       {
         property: "og:description",
         content:
@@ -92,14 +92,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Ha-Meem OS — Good Morning, Mr. Sajid" },
+      { name: "twitter:title", content: "Ha-Meem OS — Enterprise Command Center" },
       { name: "twitter:description", content: "Executive operating system for Ha-Meem Group. 26 factories, one calm morning briefing." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/acbe3239-6e90-4369-9550-f8ac02113b30/id-preview-15e57353--4416fa92-073a-43ae-be52-78d89f89eede.lovable.app-1784525632472.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/acbe3239-6e90-4369-9550-f8ac02113b30/id-preview-15e57353--4416fa92-073a-43ae-be52-78d89f89eede.lovable.app-1784525632472.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "" },
       {
@@ -122,6 +120,9 @@ function RootShell({ children }: { children: ReactNode }) {
       </head>
       <body>
         {children}
+        <div role="note" aria-label="Demo with simulated data" style={{ position: "fixed", left: "50%", bottom: 10, transform: "translateX(-50%)", zIndex: 2147483000, pointerEvents: "none", padding: "4px 10px", borderRadius: 999, background: "rgba(10,12,16,.72)", border: "1px solid rgba(255,255,255,.14)", color: "rgba(255,255,255,.78)", font: "600 10px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace", letterSpacing: ".12em", backdropFilter: "blur(6px)" }}>
+          DEMO · SIMULATED DATA
+        </div>
         <Scripts />
       </body>
     </html>
